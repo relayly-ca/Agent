@@ -53,6 +53,18 @@ Categories follow Hermes' own vocabulary (`software-development`,
 `data-science`, `devops`, `security`, `productivity`, `autonomous-ai-agents`) so
 the bench sorts alongside bundled skills rather than in a silo.
 
+## Business in a Box
+
+[`business-in-a-box/`](business-in-a-box/) is a separate installable pack: nine
+skills that run a company's back office — finance, sales ops, support, HR, legal
+and compliance, admin, marketing, IT — under a control plane (`company-os`) that
+enforces four approval gates, segregation of duties, an audit trail, and the
+licensed-work boundary.
+
+```bash
+./business-in-a-box/install.sh
+```
+
 ## Beyond the bench
 
 - **[`docs/hermes-ecosystem.md`](docs/hermes-ecosystem.md)** — catalog of the

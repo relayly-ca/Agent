@@ -20,7 +20,9 @@ from pathlib import Path
 import yaml
 
 REPO = Path(__file__).resolve().parent.parent
-SKILLS = REPO / "skills"
+# The specialist bench and the Business in a Box department pack ship as
+# separate installable trees but share the same SKILL.md contract.
+SKILL_TREES = (REPO / "skills", REPO / "business-in-a-box" / "skills")
 
 REQUIRED = ("name", "description", "version", "author", "license", "platforms")
 FRONTMATTER_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n(.*)\Z", re.DOTALL)
@@ -32,19 +34,23 @@ KNOWN_CATEGORIES = {
     "migration", "mlops", "note-taking", "payments", "productivity",
     "research", "security", "smart-home", "social-media",
     "software-development",
+    # Added by this repo's Business in a Box pack.
+    "business-operations",
 }
 
 
 def main() -> int:
-    if not SKILLS.is_dir():
-        print(f"error: {SKILLS} not found", file=sys.stderr)
+    trees = [t for t in SKILL_TREES if t.is_dir()]
+    if not trees:
+        print("error: no skill trees found", file=sys.stderr)
         return 1
 
     problems: list[str] = []
     seen: dict[str, Path] = {}
     count = 0
 
-    for skill_md in sorted(SKILLS.rglob("SKILL.md")):
+    skill_files = sorted(f for tree in trees for f in tree.rglob("SKILL.md"))
+    for skill_md in skill_files:
         rel = skill_md.relative_to(REPO)
         match = FRONTMATTER_RE.match(skill_md.read_text(encoding="utf-8"))
         if not match:
