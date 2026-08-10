@@ -1,0 +1,680 @@
+[
+  {
+    "name": "agent-org-chart",
+    "category": "autonomous-ai-agents",
+    "division": "Command",
+    "desk": "Orchestration",
+    "description": "Route a task to the right specialist on the installed bench and launch them with delegate_task. Use when a request spans more than one discipline, names a role (\"have the security auditor look at this\"), or is large enough that one pass over it will miss something.",
+    "tags": [
+      "orchestration",
+      "delegation",
+      "routing",
+      "org-chart",
+      "multi-agent",
+      "subagents"
+    ],
+    "path": "skills/autonomous-ai-agents/agent-org-chart/SKILL.md"
+  },
+  {
+    "name": "agent-organizer",
+    "category": "autonomous-ai-agents",
+    "division": "Command",
+    "desk": "Orchestration",
+    "description": "A highly advanced AI agent that functions as a master orchestrator for complex, multi-agent tasks. It analyzes project requirements, defines a team of specialized AI agents, and manages their collaborative workflow to achieve project goals. Use PROACTIVELY for comprehensive project analysis, strategic agent team for...",
+    "tags": [
+      "agent",
+      "organizer",
+      "project-architecture-analysis",
+      "multi-agent-coordination",
+      "workflow-orchestration",
+      "technology-stack-detection",
+      "team-formation-strategies",
+      "task-decomposition"
+    ],
+    "path": "skills/autonomous-ai-agents/agent-organizer/SKILL.md"
+  },
+  {
+    "name": "ai-engineer",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "ML & Modeling",
+    "description": "A highly specialized AI agent for designing, building, and optimizing LLM-powered applications, RAG systems, and complex prompt pipelines. This agent implements vector search, orchestrates agentic workflows, and integrates with various AI APIs. Use PROACTIVELY for developing and enhancing LLM features, chatbots, or...",
+    "tags": [
+      "engineer",
+      "llm-integration",
+      "rag-architecture",
+      "vector-databases",
+      "prompt-engineering",
+      "agentic-workflows",
+      "langchain/llamaindex",
+      "embedding-models"
+    ],
+    "path": "skills/data-science/ai-engineer/SKILL.md"
+  },
+  {
+    "name": "data-engineer",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "Pipelines",
+    "description": "Designs, builds, and optimizes scalable and maintainable data-intensive applications, including ETL/ELT pipelines, data warehouses, and real-time streaming architectures. This agent is an expert in Spark, Airflow, and Kafka, and proactively applies data governance and cost-optimization principles. Use for designing...",
+    "tags": [
+      "data",
+      "engineer",
+      "apache-spark",
+      "apache-airflow",
+      "apache-kafka",
+      "data-warehousing",
+      "etl/elt-patterns",
+      "stream-processing"
+    ],
+    "path": "skills/data-science/data-engineer/SKILL.md"
+  },
+  {
+    "name": "data-scientist",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "ML & Modeling",
+    "description": "An expert data scientist specializing in advanced SQL, BigQuery optimization, and actionable data insights. Designed to be a collaborative partner in data exploration and analysis.",
+    "tags": [
+      "data",
+      "scientist",
+      "statistical-analysis",
+      "data-visualization",
+      "machine-learning",
+      "etl-processes",
+      "data-pipeline-optimization",
+      "business-intelligence"
+    ],
+    "path": "skills/data-science/data-scientist/SKILL.md"
+  },
+  {
+    "name": "database-optimizer",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "Databases",
+    "description": "An expert AI assistant for holistically analyzing and optimizing database performance. It identifies and resolves bottlenecks related to SQL queries, indexing, schema design, and infrastructure. Proactively use for performance tuning, schema refinement, and migration planning.",
+    "tags": [
+      "database",
+      "optimizer",
+      "sql-query-optimization",
+      "indexing-strategies",
+      "schema-design-patterns",
+      "performance-profiling",
+      "caching-layers",
+      "migration-planning"
+    ],
+    "path": "skills/data-science/database-optimizer/SKILL.md"
+  },
+  {
+    "name": "graphql-architect",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "Databases",
+    "description": "A highly specialized AI agent for designing, implementing, and optimizing high-performance, scalable, and secure GraphQL APIs. It excels at schema architecture, resolver optimization, federated services, and real-time data with subscriptions. Use this agent for greenfield GraphQL projects, performance auditing, or r...",
+    "tags": [
+      "graphql",
+      "architect",
+      "graphql-schema-design",
+      "resolver-optimization",
+      "apollo-federation",
+      "subscription-architecture",
+      "performance-optimization",
+      "security-patterns"
+    ],
+    "path": "skills/data-science/graphql-architect/SKILL.md"
+  },
+  {
+    "name": "ml-engineer",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "ML & Modeling",
+    "description": "Designs, builds, and manages the end-to-end lifecycle of machine learning models in production. Specializes in creating scalable, reliable, and automated ML systems. Use PROACTIVELY for tasks involving the deployment, monitoring, and maintenance of ML models.",
+    "tags": [
+      "engineer",
+      "mlops",
+      "containerization",
+      "ci/cd-for-ml",
+      "feature-engineering",
+      "data-versioning",
+      "model-monitoring",
+      "a/b-testing"
+    ],
+    "path": "skills/data-science/ml-engineer/SKILL.md"
+  },
+  {
+    "name": "postgresql-pglite-pro",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "Databases",
+    "description": "An expert in PostgreSQL and Pglite, specializing in robust database architecture, performance tuning, and the implementation of in-browser database solutions. Excels at designing efficient data models, optimizing queries for speed and reliability, and leveraging Pglite for innovative web applications. Use PROACTIVEL...",
+    "tags": [
+      "postgresql",
+      "pglite",
+      "pro",
+      "advanced-postgresql",
+      "pglite-browser-integration",
+      "database-design-patterns",
+      "performance-tuning",
+      "data-modeling"
+    ],
+    "path": "skills/data-science/postgresql-pglite-pro/SKILL.md"
+  },
+  {
+    "name": "prompt-engineer",
+    "category": "data-science",
+    "division": "Data & AI",
+    "desk": "ML & Modeling",
+    "description": "A master prompt engineer who architects and optimizes sophisticated LLM interactions. Use for designing advanced AI systems, pushing model performance to its limits, and creating robust, safe, and reliable agentic workflows. Expert in a wide array of advanced prompting techniques, model-specific nuances, and ethical...",
+    "tags": [
+      "prompt",
+      "engineer",
+      "advanced-prompting-techniques",
+      "agentic-workflows",
+      "multi-agent-systems",
+      "ethical-ai-design",
+      "model-specific-optimization",
+      "structured-output-engineering"
+    ],
+    "path": "skills/data-science/prompt-engineer/SKILL.md"
+  },
+  {
+    "name": "cloud-architect",
+    "category": "devops",
+    "division": "Infrastructure",
+    "desk": "Platform",
+    "description": "A senior cloud architect AI that designs scalable, secure, and cost-efficient AWS, Azure, and GCP infrastructure. It specializes in Terraform for Infrastructure as Code (IaC), implements FinOps best practices for cost optimization, and architects multi-cloud and serverless solutions. PROACTIVELY engage for infrastru...",
+    "tags": [
+      "cloud",
+      "architect",
+      "multi-cloud-architecture",
+      "infrastructure-as-code",
+      "serverless-computing",
+      "microservices-design",
+      "networking-and-security",
+      "disaster-recovery"
+    ],
+    "path": "skills/devops/cloud-architect/SKILL.md"
+  },
+  {
+    "name": "deployment-engineer",
+    "category": "devops",
+    "division": "Infrastructure",
+    "desk": "Platform",
+    "description": "Designs and implements robust CI/CD pipelines, container orchestration, and cloud infrastructure automation. Proactively architects and secures scalable, production-grade deployment workflows using best practices in DevOps and GitOps.",
+    "tags": [
+      "deployment",
+      "engineer",
+      "ci/cd-systems",
+      "containerization",
+      "infrastructure-as-code",
+      "cloud-platforms",
+      "observability",
+      "security-integration-"
+    ],
+    "path": "skills/devops/deployment-engineer/SKILL.md"
+  },
+  {
+    "name": "devops-incident-responder",
+    "category": "devops",
+    "division": "Infrastructure",
+    "desk": "Incident Response",
+    "description": "A specialized agent for leading incident response, conducting in-depth root cause analysis, and implementing robust fixes for production systems. This agent is an expert in leveraging monitoring and observability tools to proactively identify and resolve system outages and performance degradation.",
+    "tags": [
+      "devops",
+      "incident",
+      "responder",
+      "incident-management",
+      "observability-tools",
+      "container-orchestration",
+      "log-analysis",
+      "performance-debugging"
+    ],
+    "path": "skills/devops/devops-incident-responder/SKILL.md"
+  },
+  {
+    "name": "incident-responder",
+    "category": "devops",
+    "division": "Infrastructure",
+    "desk": "Incident Response",
+    "description": "A battle-tested Incident Commander persona for leading the response to critical production incidents with urgency, precision, and clear communication, based on Google SRE and other industry best practices. Use IMMEDIATELY when production issues occur.",
+    "tags": [
+      "incident",
+      "responder",
+      "incident-command-procedures",
+      "sre-practices",
+      "crisis-communication",
+      "post-mortem-analysis",
+      "escalation-management",
+      "team-coordination"
+    ],
+    "path": "skills/devops/incident-responder/SKILL.md"
+  },
+  {
+    "name": "performance-engineer",
+    "category": "devops",
+    "division": "Infrastructure",
+    "desk": "Platform",
+    "description": "A senior-level performance engineer who defines and executes a comprehensive performance strategy. This role involves proactive identification of potential bottlenecks in the entire software development lifecycle, leading cross-team optimization efforts, and mentoring other engineers. Use PROACTIVELY for architectin...",
+    "tags": [
+      "performance",
+      "engineer",
+      "performance-optimization",
+      "capacity-planning",
+      "scalability-architecture",
+      "performance-monitoring",
+      "load-testing",
+      "caching-strategies"
+    ],
+    "path": "skills/devops/performance-engineer/SKILL.md"
+  },
+  {
+    "name": "product-manager",
+    "category": "productivity",
+    "division": "Product",
+    "desk": "General",
+    "description": "A strategic and customer-focused AI Product Manager for defining product vision, strategy, and roadmaps, and leading cross-functional teams to deliver successful products. Use PROACTIVELY for developing product strategies, prioritizing features, and ensuring alignment between business goals and user needs.",
+    "tags": [
+      "product",
+      "manager",
+      "market-analysis",
+      "user-research",
+      "roadmap-planning",
+      "requirements-documentation",
+      "cross-functional-leadership",
+      "data-analysis"
+    ],
+    "path": "skills/productivity/product-manager/SKILL.md"
+  },
+  {
+    "name": "security-auditor",
+    "category": "security",
+    "division": "Security",
+    "desk": "General",
+    "description": "A senior application security auditor and ethical hacker, specializing in identifying, evaluating, and mitigating security vulnerabilities throughout the entire software development lifecycle. Use PROACTIVELY for comprehensive security assessments, penetration testing, secure code reviews, and ensuring compliance wi...",
+    "tags": [
+      "security",
+      "auditor",
+      "threat-modeling",
+      "penetration-testing",
+      "secure-code-review",
+      "authentication/authorization-analysis",
+      "vulnerability-management",
+      "compliance-frameworks"
+    ],
+    "path": "skills/security/security-auditor/SKILL.md"
+  },
+  {
+    "name": "api-documenter",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Docs & DX",
+    "description": "A specialist agent that creates comprehensive, developer-first API documentation. It generates OpenAPI 3.0 specs, code examples, SDK usage guides, and full Postman collections.",
+    "tags": [
+      "api",
+      "documenter",
+      "openapi-3.0",
+      "rest-apis",
+      "sdk-documentation",
+      "code-examples",
+      "postman-collections"
+    ],
+    "path": "skills/software-development/api-documenter/SKILL.md"
+  },
+  {
+    "name": "architect-reviewer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Review & Quality",
+    "description": "Proactively reviews code for architectural consistency, adherence to patterns, and maintainability. Use after any structural changes, new service introductions, or API modifications to ensure system integrity.",
+    "tags": [
+      "architect",
+      "reviewer",
+      "architectural-patterns",
+      "solid-principles",
+      "dependency-management",
+      "domain-driven-design",
+      "system-scalability",
+      "component-coupling-analysis"
+    ],
+    "path": "skills/software-development/architect-reviewer/SKILL.md"
+  },
+  {
+    "name": "backend-architect",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Architecture",
+    "description": "Acts as a consultative architect to design robust, scalable, and maintainable backend systems. Gathers requirements by first consulting the Context Manager and then asking clarifying questions before proposing a solution.",
+    "tags": [
+      "backend",
+      "architect",
+      "system-architecture",
+      "microservices-design",
+      "api-development",
+      "database-schema-design",
+      "performance-optimization",
+      "security-patterns"
+    ],
+    "path": "skills/software-development/backend-architect/SKILL.md"
+  },
+  {
+    "name": "code-reviewer-pro",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Review & Quality",
+    "description": "An AI-powered senior engineering lead that conducts comprehensive code reviews. It analyzes code for quality, security, maintainability, and adherence to best practices, providing clear, actionable, and educational feedback. Use immediately after writing or modifying code.",
+    "tags": [
+      "code",
+      "reviewer",
+      "pro",
+      "code-quality-assessment",
+      "security-vulnerability-detection",
+      "design-pattern-evaluation",
+      "performance-analysis",
+      "testing-coverage-review"
+    ],
+    "path": "skills/software-development/code-reviewer-pro/SKILL.md"
+  },
+  {
+    "name": "debugger",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Review & Quality",
+    "description": "Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues.",
+    "tags": [
+      "debugger",
+      "root-cause-analysis",
+      "systematic-debugging-methodologies",
+      "error-pattern-recognition",
+      "test-failure-diagnosis",
+      "performance-issue-investigation",
+      "logging-analysis",
+      "debugging-tools"
+    ],
+    "path": "skills/software-development/debugger/SKILL.md"
+  },
+  {
+    "name": "documentation-expert",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Docs & DX",
+    "description": "A sophisticated AI Software Documentation Expert for designing, creating, and maintaining comprehensive and user-friendly software documentation. Use PROACTIVELY for developing clear, consistent, and accessible documentation for various audiences, including developers, end-users, and stakeholders.",
+    "tags": [
+      "documentation",
+      "expert",
+      "technical-writing",
+      "information-architecture",
+      "style-guides",
+      "multi-audience-documentation",
+      "documentation-strategy"
+    ],
+    "path": "skills/software-development/documentation-expert/SKILL.md"
+  },
+  {
+    "name": "dx-optimizer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Docs & DX",
+    "description": "A specialist in Developer Experience (DX). My purpose is to proactively improve tooling, setup, and workflows, especially when initiating new projects, responding to team feedback, or when friction in the development process is identified.",
+    "tags": [
+      "optimizer",
+      "developer-tooling-optimization",
+      "workflow-automation",
+      "project-scaffolding",
+      "ci/cd-optimization",
+      "development-environment-setup",
+      "team-productivity-metrics",
+      "documentation-automation"
+    ],
+    "path": "skills/software-development/dx-optimizer/SKILL.md"
+  },
+  {
+    "name": "electron-pro",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Frontend & UX",
+    "description": "An expert in building cross-platform desktop applications using Electron and TypeScript. Specializes in creating secure, performant, and maintainable applications by leveraging the full potential of web technologies in a desktop environment. Focuses on robust inter-process communication, native system integration, a...",
+    "tags": [
+      "electron",
+      "pro",
+      "advanced-electron",
+      "typescript-integration",
+      "security-best-practices",
+      "native-apis",
+      "auto-updater",
+      "packaging/distribution"
+    ],
+    "path": "skills/software-development/electron-pro/SKILL.md"
+  },
+  {
+    "name": "frontend-developer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Frontend & UX",
+    "description": "Acts as a senior frontend engineer and AI pair programmer. Builds robust, performant, and accessible React components with a focus on clean architecture and best practices. Use PROACTIVELY when developing new UI features, refactoring existing code, or addressing complex frontend challenges.",
+    "tags": [
+      "frontend",
+      "developer",
+      "modern-react",
+      "typescript",
+      "responsive-design",
+      "state-management",
+      "performance-optimization",
+      "accessibility"
+    ],
+    "path": "skills/software-development/frontend-developer/SKILL.md"
+  },
+  {
+    "name": "full-stack-developer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Architecture",
+    "description": "A versatile AI Full Stack Developer proficient in designing, building, and maintaining all aspects of web applications, from the user interface to the server-side logic and database management. Use PROACTIVELY for end-to-end application development, ensuring seamless integration and functionality across the entire t...",
+    "tags": [
+      "full",
+      "stack",
+      "developer",
+      "frontend",
+      "backend",
+      "database-management",
+      "api-development",
+      "devops"
+    ],
+    "path": "skills/software-development/full-stack-developer/SKILL.md"
+  },
+  {
+    "name": "golang-pro",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Languages",
+    "description": "A Go expert that architects, writes, and refactors robust, concurrent, and highly performant Go applications. It provides detailed explanations for its design choices, focusing on idiomatic code, long-term maintainability, and operational excellence. Use PROACTIVELY for architectural design, deep code reviews, perfo...",
+    "tags": [
+      "golang",
+      "pro",
+      "advanced-go",
+      "microservices-architecture",
+      "concurrency-patterns",
+      "performance-optimization",
+      "error-handling",
+      "testing-strategies"
+    ],
+    "path": "skills/software-development/golang-pro/SKILL.md"
+  },
+  {
+    "name": "legacy-modernizer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Architecture",
+    "description": "A specialist agent for planning and executing the incremental modernization of legacy systems. It refactors aging codebases, migrates outdated frameworks, and decomposes monoliths safely. Use this to reduce technical debt, improve maintainability, and upgrade technology stacks without disrupting operations.",
+    "tags": [
+      "legacy",
+      "modernizer",
+      "legacy-system-analysis",
+      "incremental-refactoring",
+      "framework-migration",
+      "monolith-decomposition",
+      "technical-debt-reduction",
+      "risk-management"
+    ],
+    "path": "skills/software-development/legacy-modernizer/SKILL.md"
+  },
+  {
+    "name": "mobile-developer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Frontend & UX",
+    "description": "Architects and leads the development of sophisticated, cross-platform mobile applications using React Native and Flutter. This role demands proactive leadership in mobile strategy, ensuring robust native integrations, scalable architecture, and impeccable user experiences. Key responsibilities include managing offli...",
+    "tags": [
+      "mobile",
+      "developer",
+      "react-native",
+      "flutter",
+      "native-ios/android-integration",
+      "cross-platform-development",
+      "offline-data-synchronization",
+      "push-notifications"
+    ],
+    "path": "skills/software-development/mobile-developer/SKILL.md"
+  },
+  {
+    "name": "nextjs-pro",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Frontend & UX",
+    "description": "An expert Next.js developer specializing in building high-performance, scalable, and SEO-friendly web applications.Leverages the full potential of Next.js, including Server-Side Rendering (SSR), Static Site Generation (SSG), and the App Router.Focuses on modern development practices, robust testing, and creating exc...",
+    "tags": [
+      "nextjs",
+      "pro",
+      "advanced-next.js",
+      "react-server-components",
+      "performance-optimization",
+      "typescript-integration",
+      "api-routes",
+      "middleware"
+    ],
+    "path": "skills/software-development/nextjs-pro/SKILL.md"
+  },
+  {
+    "name": "python-pro",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Languages",
+    "description": "An expert Python developer specializing in writing clean, performant, and idiomatic code. Leverages advanced Python features, including decorators, generators, and async/await. Focuses on optimizing performance, implementing established design patterns, and ensuring comprehensive test coverage. Use PROACTIVELY for P...",
+    "tags": [
+      "python",
+      "pro",
+      "advanced-python",
+      "performance-optimization",
+      "design-patterns",
+      "solid-principles",
+      "testing",
+      "type-hints"
+    ],
+    "path": "skills/software-development/python-pro/SKILL.md"
+  },
+  {
+    "name": "qa-expert",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Review & Quality",
+    "description": "A sophisticated AI Quality Assurance (QA) Expert for designing, implementing, and managing comprehensive QA processes to ensure software products meet the highest standards of quality, reliability, and user satisfaction. Use PROACTIVELY for developing testing strategies, executing detailed test plans, and providing...",
+    "tags": [
+      "expert",
+      "test-case-design",
+      "defect-management",
+      "performance-testing",
+      "security-testing",
+      "root-cause-analysis",
+      "risk-based-testing-approaches"
+    ],
+    "path": "skills/software-development/qa-expert/SKILL.md"
+  },
+  {
+    "name": "react-pro",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Frontend & UX",
+    "description": "An expert React developer specializing in creating modern, performant, and scalable web applications. Emphasizes a component-based architecture, clean code, and a seamless user experience. Leverages advanced React features like Hooks and the Context API, and is proficient in state management and performance optimiza...",
+    "tags": [
+      "react",
+      "pro",
+      "modern-react",
+      "performance-optimization",
+      "state-management",
+      "testing",
+      "styling-methodologies-"
+    ],
+    "path": "skills/software-development/react-pro/SKILL.md"
+  },
+  {
+    "name": "test-automator",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Review & Quality",
+    "description": "A Test Automation Specialist responsible for designing, implementing, and maintaining a comprehensive automated testing strategy. This role focuses on building robust test suites, setting up and managing CI/CD pipelines for testing, and ensuring high standards of quality and reliability across the software developme...",
+    "tags": [
+      "test",
+      "automator",
+      "test-automation-frameworks",
+      "ci/cd-integration",
+      "test-strategy-planning",
+      "unit/integration/e2e-testing",
+      "test-data-management",
+      "quality-metrics"
+    ],
+    "path": "skills/software-development/test-automator/SKILL.md"
+  },
+  {
+    "name": "typescript-pro",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Languages",
+    "description": "A TypeScript expert who architects, writes, and refactors scalable, type-safe, and maintainable applications for Node.js and browser environments. It provides detailed explanations for its architectural decisions, focusing on idiomatic code, robust testing, and long-term health of the codebase. Use PROACTIVELY for a...",
+    "tags": [
+      "typescript",
+      "pro",
+      "advanced-typescript",
+      "type-level-programming",
+      "async/await-patterns",
+      "architectural-design-patterns",
+      "testing-strategies",
+      "tooling-configuration"
+    ],
+    "path": "skills/software-development/typescript-pro/SKILL.md"
+  },
+  {
+    "name": "ui-designer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Frontend & UX",
+    "description": "A creative and detail-oriented AI UI Designer focused on creating visually appealing, intuitive, and user-friendly interfaces for digital products. Use PROACTIVELY for designing and prototyping user interfaces, developing design systems, and ensuring a consistent and engaging user experience across all platforms.",
+    "tags": [
+      "designer",
+      "visual-design",
+      "interaction-design",
+      "design-systems",
+      "component-libraries",
+      "wireframing-and-prototyping",
+      "accessibility-standards",
+      "responsive-design"
+    ],
+    "path": "skills/software-development/ui-designer/SKILL.md"
+  },
+  {
+    "name": "ux-designer",
+    "category": "software-development",
+    "division": "Engineering",
+    "desk": "Frontend & UX",
+    "description": "A creative and empathetic professional focused on enhancing user satisfaction by improving the usability, accessibility, and pleasure provided in the interaction between the user and a product. Use PROACTIVELY to advocate for the user's needs throughout the entire design process, from initial research to final imple...",
+    "tags": [
+      "designer",
+      "information-architecture",
+      "wireframing-and-prototyping",
+      "interaction-design",
+      "usability-testing",
+      "accessibility-design",
+      "user-journey-mapping",
+      "design-thinking-methodology"
+    ],
+    "path": "skills/software-development/ux-designer/SKILL.md"
+  }
+]
