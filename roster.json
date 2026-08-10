@@ -34,6 +34,22 @@
     "path": "skills/autonomous-ai-agents/agent-organizer/SKILL.md"
   },
   {
+    "name": "chief-of-staff",
+    "category": "autonomous-ai-agents",
+    "division": "Command",
+    "desk": "Command",
+    "description": "The single controlling agent. Owns the conversation with the operator across every surface, holds the durable picture of what is going on, routes work to the specialist bench and the department pack, and decides what to handle directly versus delegate. Load this at the top of every session — it is the main agent's identity, not a helper.",
+    "tags": [
+      "orchestration",
+      "routing",
+      "identity",
+      "chief-of-staff",
+      "main-agent",
+      "delegation"
+    ],
+    "path": "skills/autonomous-ai-agents/chief-of-staff/SKILL.md"
+  },
+  {
     "name": "ai-engineer",
     "category": "data-science",
     "division": "Data & AI",

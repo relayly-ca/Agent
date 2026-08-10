@@ -1,8 +1,12 @@
 # Roster
 
-38 specialists, generated from `skills/` by `tools/build_roster.py`. Do not edit by hand.
+39 specialists, generated from `skills/` by `tools/build_roster.py`. Do not edit by hand.
 
-## Command (2)
+## Command (3)
+
+**Command**
+
+- `chief-of-staff` — The single controlling agent
 
 **Orchestration**
 

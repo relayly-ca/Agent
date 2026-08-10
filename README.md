@@ -1,8 +1,13 @@
 # agent
 
 A specialist bench for [Hermes Agent](https://github.com/NousResearch/hermes-agent):
-37 specialist skills plus the org-chart routing skill that lets Hermes staff a
-task from them instead of doing everything in one context.
+One controlling agent (`chief-of-staff`), 37 specialist skills it draws on, and
+the org-chart routing skill that lets it staff a task from them instead of doing
+everything in one context.
+
+You run **one** agent, not forty-seven. Skills are procedural memory it loads on
+demand; `delegate_task` spawns ephemeral children for parallel work. The main
+agent is the only thing with continuity — see [`docs/direction.md`](docs/direction.md).
 
 Hermes discovers user-local skills at `$HERMES_HOME/skills/`. This repo installs
 into that tree — no fork of Hermes, no patched runtime.
@@ -64,6 +69,14 @@ licensed-work boundary.
 ```bash
 ./business-in-a-box/install.sh
 ```
+
+## Architecture & surfaces
+
+- **[`docs/direction.md`](docs/direction.md)** — where the repo stands, an honest
+  read on what's weak, and the build order
+- **[`docs/surfaces.md`](docs/surfaces.md)** — Telegram + Matrix, voice, and the
+  multi-agent decision: built-in `delegate_task` for ephemeral fan-out plus
+  `profile_routing` for durable per-room identity, no third-party framework
 
 ## Beyond the bench
 

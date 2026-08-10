@@ -38,6 +38,7 @@ DIVISIONS: dict[str, str] = {
 
 # Desk assignment inside a division. First matching rule wins; order matters.
 DESK_RULES: list[tuple[str, tuple[str, ...]]] = [
+    ("Command", ("chief-of-staff",)),
     ("Orchestration", ("agent-organizer", "agent-org-chart")),
     ("Review & Quality", ("code-reviewer", "architect-reviewer", "qa-expert",
                           "test-automator", "debugger")),

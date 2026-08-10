@@ -290,6 +290,29 @@ def render_skill(agent: Subagent, siblings: list[str], attribution: str) -> str:
     return "\n".join(frontmatter) + "\n\n" + body + "\n"
 
 
+def clean_generated(dest: Path) -> int:
+    """Remove only skills this script generated.
+
+    Generated skills carry `metadata.hermes.source.upstream` in their
+    frontmatter; hand-written ones (chief-of-staff, agent-org-chart) do not, and
+    a blanket rmtree would silently delete them.
+    """
+    removed = 0
+    for skill_md in sorted(dest.rglob("SKILL.md")):
+        match = FRONTMATTER_RE.match(skill_md.read_text(encoding="utf-8"))
+        if not match:
+            continue
+        if "upstream: lst97/claude-code-sub-agents" not in match.group(1):
+            continue
+        shutil.rmtree(skill_md.parent)
+        removed += 1
+    # Drop category dirs left empty behind them.
+    for category in sorted(p for p in dest.iterdir() if p.is_dir()):
+        if not any(category.iterdir()):
+            category.rmdir()
+    return removed
+
+
 def load_subagents(source: Path) -> list[Subagent]:
     agents_dir = source / "agents"
     if not agents_dir.is_dir():
@@ -342,7 +365,8 @@ def main() -> int:
         raise SystemExit("error: no subagents found")
 
     if args.clean and args.dest.exists():
-        shutil.rmtree(args.dest)
+        removed = clean_generated(args.dest)
+        print(f"  cleaned {removed} generated skills (hand-written ones kept)")
 
     attribution = "SIO TOU LAI (lst97), adapted for Hermes Agent"
 

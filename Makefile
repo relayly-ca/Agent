@@ -24,14 +24,11 @@ convert:
 	python3 tools/convert_subagents.py --source $(SUBAGENTS_SRC)
 	python3 tools/build_roster.py
 
-# --clean wipes skills/, so restore the hand-written org-chart skill afterwards.
+# --clean removes only generated skills; hand-written ones are preserved.
 regen:
 	rm -rf $(SUBAGENTS_SRC)
 	git clone --depth 1 $(SUBAGENTS_REPO) $(SUBAGENTS_SRC)
-	git stash push -- skills/autonomous-ai-agents/agent-org-chart 2>/dev/null || true
 	python3 tools/convert_subagents.py --source $(SUBAGENTS_SRC) --clean
-	git checkout -- skills/autonomous-ai-agents/agent-org-chart 2>/dev/null || \
-		git stash pop 2>/dev/null || true
 	python3 tools/build_roster.py
 
 check:
