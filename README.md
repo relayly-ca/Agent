@@ -44,12 +44,24 @@ ROSTER.md  roster.json              generated index + org chart
 install.sh                          link/copy into $HERMES_HOME/skills
 tools/convert_subagents.py          upstream subagents -> Hermes skills
 tools/build_roster.py               skills/ -> roster
+docs/hermes-ecosystem.md            catalog: agents, crews, dashboards, registries
+docs/crew-blueprints.md             copy-paste bootstrap prompts for 5 crews
 docs/integration-assessment.md      what was integrated, what wasn't, why
 ```
 
 Categories follow Hermes' own vocabulary (`software-development`,
 `data-science`, `devops`, `security`, `productivity`, `autonomous-ai-agents`) so
 the bench sorts alongside bundled skills rather than in a silo.
+
+## Beyond the bench
+
+- **[`docs/hermes-ecosystem.md`](docs/hermes-ecosystem.md)** — catalog of the
+  wider Hermes ecosystem: prebuilt crews, ~13 self-hosted dashboards, skill
+  registries, memory providers, deployment images, domain agents. With
+  `hermes skills install` syntax so you can pull any of it down.
+- **[`docs/crew-blueprints.md`](docs/crew-blueprints.md)** — copy-paste
+  bootstrap prompts for five crews (general fleet, chief of staff, job hunter,
+  content studio, study crew), plus how to adapt the shape.
 
 ## Regenerating
 
