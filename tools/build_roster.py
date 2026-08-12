@@ -31,6 +31,8 @@ DIVISIONS: dict[str, str] = {
     "autonomous-ai-agents": "Command",
     "software-development": "Engineering",
     "data-science": "Data & AI",
+    "research": "Research & Notes",
+    "note-taking": "Research & Notes",
     "devops": "Infrastructure",
     "security": "Security",
     "productivity": "Product",
@@ -50,6 +52,8 @@ DESK_RULES: list[tuple[str, tuple[str, ...]]] = [
     ("ML & Modeling", ("ml-engineer", "ai-engineer", "prompt-engineer",
                        "data-scientist")),
     ("Pipelines", ("data-engineer",)),
+    ("Sources", ("notebook-librarian",)),
+    ("Vault", ("vault-scribe",)),
     ("Incident Response", ("incident-responder", "devops-incident")),
     ("Platform", ("cloud-architect", "deployment-engineer", "performance-engineer")),
 ]
@@ -94,8 +98,8 @@ def build_markdown(entries: list[dict]) -> str:
             entry["desk"], []
         ).append(entry)
 
-    order = ["Command", "Engineering", "Data & AI", "Infrastructure",
-             "Security", "Product"]
+    order = ["Command", "Engineering", "Data & AI", "Research & Notes",
+             "Infrastructure", "Security", "Product"]
     divisions = [d for d in order if d in by_division]
     divisions += [d for d in sorted(by_division) if d not in order]
 

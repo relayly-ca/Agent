@@ -1,6 +1,12 @@
 SUBAGENTS_SRC ?= /tmp/claude-code-sub-agents
 SUBAGENTS_REPO := https://github.com/lst97/claude-code-sub-agents
 
+# Skills written by hand rather than converted from upstream. `regen --clean`
+# wipes skills/ wholesale, so these are stashed across it and restored after.
+HANDWRITTEN := skills/autonomous-ai-agents/agent-org-chart \
+               skills/research/notebook-librarian \
+               skills/note-taking/vault-scribe
+
 .PHONY: help install uninstall roster convert regen check clean
 
 help:
@@ -24,13 +30,13 @@ convert:
 	python3 tools/convert_subagents.py --source $(SUBAGENTS_SRC)
 	python3 tools/build_roster.py
 
-# --clean wipes skills/, so restore the hand-written org-chart skill afterwards.
+# --clean wipes skills/, so restore the hand-written skills afterwards.
 regen:
 	rm -rf $(SUBAGENTS_SRC)
 	git clone --depth 1 $(SUBAGENTS_REPO) $(SUBAGENTS_SRC)
-	git stash push -- skills/autonomous-ai-agents/agent-org-chart 2>/dev/null || true
+	git stash push -- $(HANDWRITTEN) 2>/dev/null || true
 	python3 tools/convert_subagents.py --source $(SUBAGENTS_SRC) --clean
-	git checkout -- skills/autonomous-ai-agents/agent-org-chart 2>/dev/null || \
+	git checkout -- $(HANDWRITTEN) 2>/dev/null || \
 		git stash pop 2>/dev/null || true
 	python3 tools/build_roster.py
 

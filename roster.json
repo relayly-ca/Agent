@@ -268,6 +268,23 @@
     "path": "skills/devops/performance-engineer/SKILL.md"
   },
   {
+    "name": "vault-scribe",
+    "category": "note-taking",
+    "division": "Research & Notes",
+    "desk": "Vault",
+    "description": "File research into an Obsidian vault as linked Markdown notes with clean frontmatter, citations, and no duplicates. Use when an answer or document extract should be kept rather than just read, when the user asks to save something to their vault or notes, or when following up on a source that already has a note.",
+    "tags": [
+      "obsidian",
+      "notes",
+      "vault",
+      "markdown",
+      "frontmatter",
+      "knowledge-base",
+      "mcp"
+    ],
+    "path": "skills/note-taking/vault-scribe/SKILL.md"
+  },
+  {
     "name": "product-manager",
     "category": "productivity",
     "division": "Product",
@@ -284,6 +301,23 @@
       "data-analysis"
     ],
     "path": "skills/productivity/product-manager/SKILL.md"
+  },
+  {
+    "name": "notebook-librarian",
+    "category": "research",
+    "division": "Research & Notes",
+    "desk": "Sources",
+    "description": "Register NotebookLM notebooks from a share link and answer questions grounded in the PDFs inside them, with citations intact. Use when the user pastes a notebooklm.google.com URL, asks what a document or source pack says, or wants research answered from their own uploaded material rather than from model memory.",
+    "tags": [
+      "research",
+      "notebooklm",
+      "citations",
+      "grounding",
+      "pdf",
+      "sources",
+      "mcp"
+    ],
+    "path": "skills/research/notebook-librarian/SKILL.md"
   },
   {
     "name": "security-auditor",

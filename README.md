@@ -1,7 +1,7 @@
 # agent
 
 A specialist bench for [Hermes Agent](https://github.com/NousResearch/hermes-agent):
-37 specialist skills plus the org-chart routing skill that lets Hermes staff a
+39 specialist skills plus the org-chart routing skill that lets Hermes staff a
 task from them instead of doing everything in one context.
 
 Hermes discovers user-local skills at `$HERMES_HOME/skills/`. This repo installs
@@ -46,6 +46,7 @@ tools/convert_subagents.py          upstream subagents -> Hermes skills
 tools/build_roster.py               skills/ -> roster
 docs/hermes-ecosystem.md            catalog: agents, crews, dashboards, registries
 docs/crew-blueprints.md             copy-paste bootstrap prompts for 5 crews
+docs/notebooklm-obsidian.md         NotebookLM share links -> Obsidian vault, via MCP
 docs/integration-assessment.md      what was integrated, what wasn't, why
 ```
 
@@ -62,6 +63,11 @@ the bench sorts alongside bundled skills rather than in a silo.
 - **[`docs/crew-blueprints.md`](docs/crew-blueprints.md)** — copy-paste
   bootstrap prompts for five crews (general fleet, chief of staff, job hunter,
   content studio, study crew), plus how to adapt the shape.
+- **[`docs/notebooklm-obsidian.md`](docs/notebooklm-obsidian.md)** — a research
+  loop, via two MCP servers wired into both Hermes and Claude Code: paste a
+  NotebookLM share link, ask questions grounded in the PDFs inside it, file the
+  answers into an Obsidian vault with citations intact. Drives the
+  `notebook-librarian` and `vault-scribe` specialists.
 
 ## Regenerating
 
@@ -79,8 +85,9 @@ vocabulary (`Read`/`Bash`/`Task`) to Hermes' (`read_file`/`terminal`/
 `delegate_task`), unfolds trigger criteria into a `When to Use` section, and
 records what the MCP servers upstream assumed. Body prose is preserved verbatim.
 
-`--clean` wipes `skills/`, including hand-written skills. `agent-org-chart` is
-hand-written; re-add it after a clean regen, or drop `--clean`.
+`--clean` wipes `skills/`, including hand-written skills. `agent-org-chart`,
+`notebook-librarian` and `vault-scribe` are hand-written; re-add them after a
+clean regen, or drop `--clean`. `make regen` stashes and restores them for you.
 
 ## Fable 5
 

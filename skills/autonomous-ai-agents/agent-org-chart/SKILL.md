@@ -39,6 +39,7 @@ you (Hermes)
     ├── Engineering ....... 21  architecture, frontend/UX, languages,
     │                           review & quality, docs & DX
     ├── Data & AI .......... 8  ML & modeling, pipelines, databases
+    ├── Research & Notes ... 2  notebook-librarian, vault-scribe
     ├── Infrastructure ..... 5  platform, incident response
     ├── Security ........... 1  security-auditor
     └── Product ............ 1  product-manager
@@ -47,6 +48,12 @@ you (Hermes)
 `ROSTER.md` in this repo is the full list with one-line summaries;
 `roster.json` is the same data machine-readable. Both are generated from the
 installed skills, so they never describe a specialist you don't have.
+
+Research & Notes is the one division whose specialists need more than a skill:
+both declare `requires.mcp_servers` in their frontmatter and are inert without
+those servers configured. Check before you delegate — a child that discovers
+its tools are missing burns a full spawn to tell you so. Setup is in
+`docs/notebooklm-obsidian.md`.
 
 ## How to Route
 

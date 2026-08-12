@@ -1,6 +1,6 @@
 # Roster
 
-38 specialists, generated from `skills/` by `tools/build_roster.py`. Do not edit by hand.
+40 specialists, generated from `skills/` by `tools/build_roster.py`. Do not edit by hand.
 
 ## Command (2)
 
@@ -65,6 +65,16 @@
 **Pipelines**
 
 - `data-engineer` — Designs, builds, and optimizes scalable and maintainable data-intensive applications, including ETL/ELT pip...
+
+## Research & Notes (2)
+
+**Sources**
+
+- `notebook-librarian` — Register NotebookLM notebooks from a share link and answer questions grounded in the PDFs inside them, with...
+
+**Vault**
+
+- `vault-scribe` — File research into an Obsidian vault as linked Markdown notes with clean frontmatter, citations, and no dup...
 
 ## Infrastructure (5)
 
